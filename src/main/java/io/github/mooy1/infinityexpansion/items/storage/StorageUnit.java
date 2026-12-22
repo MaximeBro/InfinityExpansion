@@ -154,6 +154,7 @@ public final class StorageUnit extends MenuBlock implements DistinctiveItem {
         blockMenuPreset.addMenuClickHandler(DISPLAY_SLOT, ChestMenuUtils.getEmptyClickHandler());
         blockMenuPreset.addItem(INTERACT_SLOT, INTERACTION_ITEM);
         blockMenuPreset.addItem(STATUS_SLOT, LOADING_ITEM);
+        blockMenuPreset.addMenuClickHandler(STATUS_SLOT, ChestMenuUtils.getEmptyClickHandler());
     }
 
     @Nonnull
